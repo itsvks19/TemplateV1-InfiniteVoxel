@@ -1,0 +1,1 @@
+{"dateModified":1460376462,"fileData":"package JAVARuntime;\n\n// Useful imports\nimport java.util.*;\nimport java.text.*;\nimport java.net.*;\nimport java.math.*;\nimport java.io.*;\nimport java.nio.*;\n\n/**\n * @Author \n*/\npublic class GenData { \n\n}\n","fileSizeBytes":203}
